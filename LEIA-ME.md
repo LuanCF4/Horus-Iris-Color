@@ -1,4 +1,4 @@
-# Íris Color
+# <img src="images/icon.svg" width="42" height="42" align="absmiddle" alt=""> Íris Color
 
 [English](README.md) · [Hórus Design](https://github.com/LuanCF4/Horus-Design-Android#addons) · 5 filtros · 22 estilos
 
@@ -26,6 +26,8 @@ Revelação (5) · Três zonas (4) · Cor seletiva (5) · Curvas e canais (4) ·
 
 ## Instalação
 
-Abra **Configurações → Addons → Loja de addons → Comunidade** e procure **Íris Color**. Para instalar pelo arquivo acima, use **Configurações → Addons → Instalar addon**. Revise o acesso ao projeto antes de confirmar.
+1. [Baixe o arquivo Iris-Color.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon) no dispositivo.
+2. No Hórus, abra **Configurações → Addons → Instalar addon** e selecione o arquivo. Confira as permissões antes de confirmar.
+3. Abra uma imagem e acesse **Filtros → Íris Color**. O addon funciona offline após a instalação.
 
 Testado na beta 204 do Hórus Design em testes locais com o renderizador Android. Solicita apenas acesso à edição do projeto. [Relatar problema](https://github.com/LuanCF4/Horus-Iris-Color/issues).
