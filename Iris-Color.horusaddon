@@ -2,7 +2,7 @@
   "format": 6,
   "id": "studio.horus.iris",
   "name": "Íris Color",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Hórus Design",
   "description": "Filtros → Íris Color · Five grading panels and editable masks / Cinco painéis de cor e máscaras.",
   "contributions": [
@@ -293,113 +293,23 @@
       "module": {
         "pages": [
           {
-            "id": "home",
-            "title": "Painel",
+            "id": "band0",
+            "title": "Luz",
             "blocks": [
               {
                 "type": "grid",
                 "items": [
                   {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
-                  },
-                  {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
-                  }
-                ]
-              },
-              {
-                "type": "text",
-                "label": "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original."
-              },
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ajustes",
-                    "open": "tune",
+                    "label": "Balanço de branco",
+                    "open": "band1",
                     "icon": "tune"
                   },
                   {
-                    "label": "Estilos",
-                    "open": "looks",
-                    "icon": "looks"
-                  },
-                  {
-                    "label": "Destino",
-                    "open": "output",
-                    "icon": "target"
-                  },
-                  {
-                    "label": "Restaurar",
-                    "icon": "reset",
-                    "values": {
-                      "exp": 20,
-                      "contrast": 9,
-                      "sh": 18,
-                      "hi": -18,
-                      "white": 8,
-                      "black": -6,
-                      "temp": 7,
-                      "bias": 0,
-                      "vib": 16,
-                      "sat": 2,
-                      "clarity": 14,
-                      "texture": 8,
-                      "fog": 0
-                    }
+                    "label": "Presença",
+                    "open": "band2",
+                    "icon": "tune"
                   }
                 ]
-              },
-              {
-                "type": "control",
-                "key": "exp"
-              },
-              {
-                "type": "control",
-                "key": "sh"
-              },
-              {
-                "type": "control",
-                "key": "hi"
-              },
-              {
-                "type": "control",
-                "key": "temp"
-              }
-            ]
-          },
-          {
-            "id": "tune",
-            "title": "Ajustes",
-            "blocks": [
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
-                  },
-                  {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
-                  }
-                ]
-              },
-              {
-                "type": "pad",
-                "x": "temp",
-                "y": "bias",
-                "label": "Temperatura × matiz"
-              },
-              {
-                "type": "section",
-                "label": "Luz"
               },
               {
                 "type": "control",
@@ -414,6 +324,21 @@
                 "key": "sh"
               },
               {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
                 "type": "control",
                 "key": "hi"
               },
@@ -426,8 +351,53 @@
                 "key": "black"
               },
               {
-                "type": "section",
-                "label": "Balanço de branco"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "Restaurar",
+                "values": {
+                  "exp": 20,
+                  "contrast": 9,
+                  "sh": 18,
+                  "hi": -18,
+                  "white": 8,
+                  "black": -6
+                },
+                "icon": "reset"
+              }
+            ]
+          },
+          {
+            "id": "band1",
+            "title": "Balanço de branco",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Luz",
+                    "open": "band0",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Presença",
+                    "open": "band2",
+                    "icon": "tune"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -438,8 +408,64 @@
                 "key": "bias"
               },
               {
-                "type": "section",
-                "label": "Presença"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "Restaurar",
+                "values": {
+                  "temp": 7,
+                  "bias": 0
+                },
+                "icon": "reset"
+              }
+            ]
+          },
+          {
+            "id": "band2",
+            "title": "Presença",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Luz",
+                    "open": "band0",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Balanço de branco",
+                    "open": "band1",
+                    "icon": "tune"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -454,12 +480,54 @@
                 "key": "clarity"
               },
               {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
                 "type": "control",
                 "key": "texture"
               },
               {
                 "type": "control",
                 "key": "fog"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "Restaurar",
+                "values": {
+                  "vib": 16,
+                  "sat": 2,
+                  "clarity": 14,
+                  "texture": 8,
+                  "fog": 0
+                },
+                "icon": "reset"
               }
             ]
           },
@@ -563,14 +631,6 @@
                 ]
               },
               {
-                "type": "control",
-                "key": "exp"
-              },
-              {
-                "type": "control",
-                "key": "sh"
-              },
-              {
                 "type": "grid",
                 "items": [
                   {
@@ -582,6 +642,35 @@
                     "label": "Mascarar cópia",
                     "run": "masked",
                     "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Restaurar",
+                    "icon": "reset",
+                    "values": {
+                      "exp": 20,
+                      "contrast": 9,
+                      "sh": 18,
+                      "hi": -18,
+                      "white": 8,
+                      "black": -6,
+                      "temp": 7,
+                      "bias": 0,
+                      "vib": 16,
+                      "sat": 2,
+                      "clarity": 14,
+                      "texture": 8,
+                      "fog": 0
+                    }
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
                   }
                 ]
               }
@@ -627,7 +716,10 @@
           "halo": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z",
           "eye": "M2 12 Q12 -2 22 12 Q12 26 2 12 Z M15 12 C15 8 9 8 9 12 C9 16 15 16 15 12 Z",
           "drop": "M12 2 C10 6 5 10 5 14 C5 24 19 24 19 14 C19 10 14 6 12 2 Z M9 14 Q9 17 12 18",
-          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22"
+          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22",
+          "shadow": "M20 15 C16 25 1 20 4 10 C5 7 7 5 10 4 C6 12 13 19 20 15 Z",
+          "middle": "M12 3 C24 3 24 21 12 21 C0 21 0 3 12 3 Z M12 3 V21 M8 5 V19 M5 8 V16",
+          "light": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z"
         },
         "commands": {
           "preview": [
@@ -691,7 +783,6 @@
       "translations": {
         "en": {
           "Aberto": "Open light",
-          "Ajustes": "Controls",
           "Alta luz": "High key",
           "Aplicar em cópia": "Apply to copy",
           "Balanço de branco": "White balance",
@@ -709,7 +800,6 @@
           "Matiz verde e magenta": "Green–magenta tint",
           "Máscara oval central": "Center oval mask",
           "Ouro suave": "Soft gold",
-          "Painel": "Panel",
           "Prata": "Silver",
           "Presença": "Presence",
           "Pretos": "Blacks",
@@ -721,9 +811,7 @@
           "Selecione uma região antes de abrir para criar uma máscara editável. Use uma camada de imagem sem máscara.": "Select a region before opening to create an editable mask. Use an unmasked image layer.",
           "Sombras": "Shadows",
           "Temperatura": "Temperature",
-          "Temperatura × matiz": "Temperature × tint",
           "Textura": "Texture",
-          "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original.": "Choose Preview to adjust. With an active selection, Mask copy preserves the original.",
           "Ver no projeto": "Preview",
           "Vivacidade": "Vibrance",
           "Íris · Revelação": "Íris · Develop"
@@ -737,46 +825,28 @@
       "params": [
         {
           "type": "SLIDER",
-          "key": "balance",
-          "label": "Balanço",
-          "min": -100,
-          "max": 100,
-          "default": 0,
-          "group": "Transição",
-          "unit": "%",
-          "hint": "Abra cada amostra para escolher a cor da faixa de luz."
+          "key": "lowHue",
+          "label": "Matiz",
+          "min": 0,
+          "max": 360,
+          "default": 196,
+          "group": "Sombras",
+          "unit": "°"
         },
         {
           "type": "SLIDER",
-          "key": "feather",
-          "label": "Sobreposição",
-          "min": 4,
-          "max": 39,
-          "default": 23,
-          "group": "Transição",
-          "unit": "%"
-        },
-        {
-          "type": "COLOR",
-          "key": "low",
-          "label": "Sombras",
-          "default": -15428658,
-          "group": "Sombras"
-        },
-        {
-          "type": "SLIDER",
-          "key": "lowMix",
-          "label": "Cor · Sombras",
+          "key": "lowSat",
+          "label": "Saturação",
           "min": 0,
           "max": 100,
-          "default": 36,
+          "default": 33,
           "group": "Sombras",
           "unit": "%"
         },
         {
           "type": "SLIDER",
-          "key": "lowY",
-          "label": "Luz · Sombras",
+          "key": "lowLum",
+          "label": "Luminância",
           "min": -100,
           "max": 100,
           "default": -7,
@@ -784,26 +854,29 @@
           "unit": "%"
         },
         {
-          "type": "COLOR",
-          "key": "mid",
-          "label": "Meios-tons",
-          "default": -1593454,
-          "group": "Meios-tons"
+          "type": "SLIDER",
+          "key": "midHue",
+          "label": "Matiz",
+          "min": 0,
+          "max": 360,
+          "default": 24,
+          "group": "Meios-tons",
+          "unit": "°"
         },
         {
           "type": "SLIDER",
-          "key": "midMix",
-          "label": "Cor · Meios-tons",
+          "key": "midSat",
+          "label": "Saturação",
           "min": 0,
           "max": 100,
-          "default": 17,
+          "default": 11,
           "group": "Meios-tons",
           "unit": "%"
         },
         {
           "type": "SLIDER",
-          "key": "midY",
-          "label": "Luz · Meios-tons",
+          "key": "midLum",
+          "label": "Luminância",
           "min": -100,
           "max": 100,
           "default": 3,
@@ -811,26 +884,29 @@
           "unit": "%"
         },
         {
-          "type": "COLOR",
-          "key": "top",
-          "label": "Realces",
-          "default": -14489,
-          "group": "Realces"
+          "type": "SLIDER",
+          "key": "topHue",
+          "label": "Matiz",
+          "min": 0,
+          "max": 360,
+          "default": 38,
+          "group": "Realces",
+          "unit": "°"
         },
         {
           "type": "SLIDER",
-          "key": "topMix",
-          "label": "Cor · Realces",
+          "key": "topSat",
+          "label": "Saturação",
           "min": 0,
           "max": 100,
-          "default": 32,
+          "default": 24,
           "group": "Realces",
           "unit": "%"
         },
         {
           "type": "SLIDER",
-          "key": "topY",
-          "label": "Luz · Realces",
+          "key": "topLum",
+          "label": "Luminância",
           "min": -100,
           "max": 100,
           "default": 4,
@@ -839,31 +915,51 @@
         },
         {
           "type": "SLIDER",
+          "key": "blend",
+          "label": "Mistura",
+          "min": 0,
+          "max": 100,
+          "default": 50,
+          "group": "Transição",
+          "unit": "%"
+        },
+        {
+          "type": "SLIDER",
+          "key": "balance",
+          "label": "Balanço",
+          "min": -100,
+          "max": 100,
+          "default": 0,
+          "group": "Transição",
+          "unit": "%"
+        },
+        {
+          "type": "SLIDER",
           "key": "power",
-          "label": "Força global",
+          "label": "Intensidade",
           "min": 0,
           "max": 100,
           "default": 88,
-          "group": "Saída",
+          "group": "Global",
           "unit": "%"
         },
         {
           "type": "SLIDER",
           "key": "sat",
-          "label": "Saturação",
+          "label": "Saturação geral",
           "min": -100,
           "max": 100,
           "default": 3,
-          "group": "Saída",
+          "group": "Global",
           "unit": "%"
         }
       ],
       "steps": [
         {
           "op": "PIXEL_FORMULA",
-          "a": "r+(1-smoothstep(0.3-$feather,0.3+$feather,l-$balance*0.22))*($lowY*0.42+$lowMix*((fract(floor($$low/65536)/256)*256/255)-0.5)*0.72)+(1-smoothstep(0,0.31+$feather,abs(l-0.5-$balance*0.22)))*($midY*0.42+$midMix*((fract(floor($$mid/65536)/256)*256/255)-0.5)*0.72)+(smoothstep(0.7-$feather,0.7+$feather,l-$balance*0.22))*($topY*0.42+$topMix*((fract(floor($$top/65536)/256)*256/255)-0.5)*0.72)",
-          "b": "g+(1-smoothstep(0.3-$feather,0.3+$feather,l-$balance*0.22))*($lowY*0.42+$lowMix*((fract(floor($$low/256)/256)*256/255)-0.5)*0.72)+(1-smoothstep(0,0.31+$feather,abs(l-0.5-$balance*0.22)))*($midY*0.42+$midMix*((fract(floor($$mid/256)/256)*256/255)-0.5)*0.72)+(smoothstep(0.7-$feather,0.7+$feather,l-$balance*0.22))*($topY*0.42+$topMix*((fract(floor($$top/256)/256)*256/255)-0.5)*0.72)",
-          "c": "b+(1-smoothstep(0.3-$feather,0.3+$feather,l-$balance*0.22))*($lowY*0.42+$lowMix*((fract(floor($$low/1)/256)*256/255)-0.5)*0.72)+(1-smoothstep(0,0.31+$feather,abs(l-0.5-$balance*0.22)))*($midY*0.42+$midMix*((fract(floor($$mid/1)/256)*256/255)-0.5)*0.72)+(smoothstep(0.7-$feather,0.7+$feather,l-$balance*0.22))*($topY*0.42+$topMix*((fract(floor($$top/1)/256)*256/255)-0.5)*0.72)",
+          "a": "r+mix(mix($lowLum*0.42+$lowSat*0.32*clamp(abs(fract(($$lowHue+0)/360)*6-3)-2,-1,1),$midLum*0.42+$midSat*0.32*clamp(abs(fract(($$midHue+0)/360)*6-3)-2,-1,1),smoothstep(0.28-$blend*0.22,0.32+$blend*0.22,l+$balance*0.24)),$topLum*0.42+$topSat*0.32*clamp(abs(fract(($$topHue+0)/360)*6-3)-2,-1,1),smoothstep(0.68-$blend*0.22,0.72+$blend*0.22,l+$balance*0.24))",
+          "b": "g+mix(mix($lowLum*0.42+$lowSat*0.32*clamp(abs(fract(($$lowHue+240)/360)*6-3)-2,-1,1),$midLum*0.42+$midSat*0.32*clamp(abs(fract(($$midHue+240)/360)*6-3)-2,-1,1),smoothstep(0.28-$blend*0.22,0.32+$blend*0.22,l+$balance*0.24)),$topLum*0.42+$topSat*0.32*clamp(abs(fract(($$topHue+240)/360)*6-3)-2,-1,1),smoothstep(0.68-$blend*0.22,0.72+$blend*0.22,l+$balance*0.24))",
+          "c": "b+mix(mix($lowLum*0.42+$lowSat*0.32*clamp(abs(fract(($$lowHue+120)/360)*6-3)-2,-1,1),$midLum*0.42+$midSat*0.32*clamp(abs(fract(($$midHue+120)/360)*6-3)-2,-1,1),smoothstep(0.28-$blend*0.22,0.32+$blend*0.22,l+$balance*0.24)),$topLum*0.42+$topSat*0.32*clamp(abs(fract(($$topHue+120)/360)*6-3)-2,-1,1),smoothstep(0.68-$blend*0.22,0.72+$blend*0.22,l+$balance*0.24))",
           "d": "$power"
         },
         {
@@ -878,17 +974,17 @@
         {
           "name": "Petróleo e mel",
           "values": {
+            "lowHue": 196,
+            "lowSat": 33,
+            "lowLum": -7,
+            "midHue": 24,
+            "midSat": 11,
+            "midLum": 3,
+            "topHue": 38,
+            "topSat": 24,
+            "topLum": 4,
+            "blend": 50,
             "balance": 0,
-            "feather": 23,
-            "low": -15428658,
-            "lowMix": 36,
-            "lowY": -7,
-            "mid": -1593454,
-            "midMix": 17,
-            "midY": 3,
-            "top": -14489,
-            "topMix": 32,
-            "topY": 4,
             "power": 88,
             "sat": 3
           }
@@ -896,17 +992,17 @@
         {
           "name": "Cereja",
           "values": {
+            "lowHue": 267,
+            "lowSat": 52,
+            "lowLum": -7,
+            "midHue": 340,
+            "midSat": 27,
+            "midLum": 3,
+            "topHue": 12,
+            "topSat": 24,
+            "topLum": 4,
+            "blend": 50,
             "balance": 11,
-            "feather": 23,
-            "low": -12050064,
-            "lowMix": 64,
-            "lowY": -7,
-            "mid": -1161600,
-            "midMix": 32,
-            "midY": 3,
-            "top": -26499,
-            "topMix": 32,
-            "topY": 4,
             "power": 88,
             "sat": 5
           }
@@ -914,17 +1010,17 @@
         {
           "name": "Filme antigo",
           "values": {
+            "lowHue": 59,
+            "lowSat": 11,
+            "lowLum": 19,
+            "midHue": 24,
+            "midSat": 13,
+            "midLum": 3,
+            "topHue": 42,
+            "topSat": 30,
+            "topLum": 4,
+            "blend": 80,
             "balance": 0,
-            "feather": 23,
-            "low": -8092831,
-            "lowMix": 36,
-            "lowY": 19,
-            "mid": -1593454,
-            "midMix": 30,
-            "midY": 3,
-            "top": -6745,
-            "topMix": 53,
-            "topY": 4,
             "power": 88,
             "sat": -35
           }
@@ -932,17 +1028,17 @@
         {
           "name": "Gelo",
           "values": {
+            "lowHue": 224,
+            "lowSat": 50,
+            "lowLum": -7,
+            "midHue": 177,
+            "midSat": 22,
+            "midLum": 3,
+            "topHue": 191,
+            "topSat": 16,
+            "topLum": 4,
+            "blend": 50,
             "balance": 0,
-            "feather": 23,
-            "low": -13346630,
-            "lowMix": 62,
-            "lowY": -7,
-            "mid": -12530491,
-            "midMix": 28,
-            "midY": 3,
-            "top": -4984321,
-            "topMix": 32,
-            "topY": 4,
             "power": 88,
             "sat": -25
           }
@@ -951,9 +1047,36 @@
       "module": {
         "pages": [
           {
-            "id": "home",
-            "title": "Painel",
+            "id": "band0",
+            "title": "Sombras",
             "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Meios-tons",
+                    "open": "band1",
+                    "icon": "middle"
+                  },
+                  {
+                    "label": "Realces",
+                    "open": "band2",
+                    "icon": "light"
+                  }
+                ]
+              },
+              {
+                "type": "control",
+                "key": "lowHue"
+              },
+              {
+                "type": "control",
+                "key": "lowSat"
+              },
+              {
+                "type": "control",
+                "key": "lowLum"
+              },
               {
                 "type": "grid",
                 "items": [
@@ -970,154 +1093,244 @@
                 ]
               },
               {
-                "type": "text",
-                "label": "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original."
-              },
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ajustes",
-                    "open": "tune",
-                    "icon": "tune"
-                  },
-                  {
-                    "label": "Estilos",
-                    "open": "looks",
-                    "icon": "looks"
-                  },
-                  {
-                    "label": "Destino",
-                    "open": "output",
-                    "icon": "target"
-                  },
-                  {
-                    "label": "Restaurar",
-                    "icon": "reset",
-                    "values": {
-                      "balance": 0,
-                      "feather": 23,
-                      "low": -15428658,
-                      "lowMix": 36,
-                      "lowY": -7,
-                      "mid": -1593454,
-                      "midMix": 17,
-                      "midY": 3,
-                      "top": -14489,
-                      "topMix": 32,
-                      "topY": 4,
-                      "power": 88,
-                      "sat": 3
-                    }
-                  }
-                ]
-              },
-              {
                 "type": "control",
-                "key": "low"
-              },
-              {
-                "type": "control",
-                "key": "mid"
-              },
-              {
-                "type": "control",
-                "key": "top"
-              },
-              {
-                "type": "control",
-                "key": "power"
-              }
-            ]
-          },
-          {
-            "id": "tune",
-            "title": "Ajustes",
-            "blocks": [
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
-                  },
-                  {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
-                  }
-                ]
-              },
-              {
-                "type": "pad",
-                "x": "balance",
-                "y": "feather",
-                "label": "Balanço × sobreposição"
-              },
-              {
-                "type": "section",
-                "label": "Transição"
+                "key": "blend"
               },
               {
                 "type": "control",
                 "key": "balance"
               },
               {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Global",
+                    "open": "band3",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Zerar faixa",
+                    "values": {
+                      "lowSat": 0,
+                      "lowLum": 0
+                    },
+                    "icon": "reset"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "band1",
+            "title": "Meios-tons",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Sombras",
+                    "open": "band0",
+                    "icon": "shadow"
+                  },
+                  {
+                    "label": "Realces",
+                    "open": "band2",
+                    "icon": "light"
+                  }
+                ]
+              },
+              {
                 "type": "control",
-                "key": "feather"
-              },
-              {
-                "type": "section",
-                "label": "Sombras"
+                "key": "midHue"
               },
               {
                 "type": "control",
-                "key": "low"
+                "key": "midSat"
               },
               {
                 "type": "control",
-                "key": "lowMix"
+                "key": "midLum"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
               },
               {
                 "type": "control",
-                "key": "lowY"
-              },
-              {
-                "type": "section",
-                "label": "Meios-tons"
+                "key": "blend"
               },
               {
                 "type": "control",
-                "key": "mid"
+                "key": "balance"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Global",
+                    "open": "band3",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Zerar faixa",
+                    "values": {
+                      "midSat": 0,
+                      "midLum": 0
+                    },
+                    "icon": "reset"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "band2",
+            "title": "Realces",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Sombras",
+                    "open": "band0",
+                    "icon": "shadow"
+                  },
+                  {
+                    "label": "Meios-tons",
+                    "open": "band1",
+                    "icon": "middle"
+                  }
+                ]
               },
               {
                 "type": "control",
-                "key": "midMix"
+                "key": "topHue"
               },
               {
                 "type": "control",
-                "key": "midY"
-              },
-              {
-                "type": "section",
-                "label": "Realces"
+                "key": "topSat"
               },
               {
                 "type": "control",
-                "key": "top"
+                "key": "topLum"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
               },
               {
                 "type": "control",
-                "key": "topMix"
+                "key": "blend"
               },
               {
                 "type": "control",
-                "key": "topY"
+                "key": "balance"
               },
               {
-                "type": "section",
-                "label": "Saída"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Global",
+                    "open": "band3",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Zerar faixa",
+                    "values": {
+                      "topSat": 0,
+                      "topLum": 0
+                    },
+                    "icon": "reset"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "band3",
+            "title": "Global",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Sombras",
+                    "open": "band0",
+                    "icon": "shadow"
+                  },
+                  {
+                    "label": "Meios-tons",
+                    "open": "band1",
+                    "icon": "middle"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -1126,6 +1339,62 @@
               {
                 "type": "control",
                 "key": "sat"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "control",
+                "key": "blend"
+              },
+              {
+                "type": "control",
+                "key": "balance"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Realces",
+                    "open": "band2",
+                    "icon": "light"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Restaurar",
+                    "values": {
+                      "power": 88,
+                      "sat": 3
+                    },
+                    "icon": "reset"
+                  }
+                ]
               }
             ]
           },
@@ -1139,17 +1408,17 @@
                   {
                     "label": "Petróleo e mel",
                     "values": {
+                      "lowHue": 196,
+                      "lowSat": 33,
+                      "lowLum": -7,
+                      "midHue": 24,
+                      "midSat": 11,
+                      "midLum": 3,
+                      "topHue": 38,
+                      "topSat": 24,
+                      "topLum": 4,
+                      "blend": 50,
                       "balance": 0,
-                      "feather": 23,
-                      "low": -15428658,
-                      "lowMix": 36,
-                      "lowY": -7,
-                      "mid": -1593454,
-                      "midMix": 17,
-                      "midY": 3,
-                      "top": -14489,
-                      "topMix": 32,
-                      "topY": 4,
                       "power": 88,
                       "sat": 3
                     }
@@ -1157,17 +1426,17 @@
                   {
                     "label": "Cereja",
                     "values": {
+                      "lowHue": 267,
+                      "lowSat": 52,
+                      "lowLum": -7,
+                      "midHue": 340,
+                      "midSat": 27,
+                      "midLum": 3,
+                      "topHue": 12,
+                      "topSat": 24,
+                      "topLum": 4,
+                      "blend": 50,
                       "balance": 11,
-                      "feather": 23,
-                      "low": -12050064,
-                      "lowMix": 64,
-                      "lowY": -7,
-                      "mid": -1161600,
-                      "midMix": 32,
-                      "midY": 3,
-                      "top": -26499,
-                      "topMix": 32,
-                      "topY": 4,
                       "power": 88,
                       "sat": 5
                     }
@@ -1175,17 +1444,17 @@
                   {
                     "label": "Filme antigo",
                     "values": {
+                      "lowHue": 59,
+                      "lowSat": 11,
+                      "lowLum": 19,
+                      "midHue": 24,
+                      "midSat": 13,
+                      "midLum": 3,
+                      "topHue": 42,
+                      "topSat": 30,
+                      "topLum": 4,
+                      "blend": 80,
                       "balance": 0,
-                      "feather": 23,
-                      "low": -8092831,
-                      "lowMix": 36,
-                      "lowY": 19,
-                      "mid": -1593454,
-                      "midMix": 30,
-                      "midY": 3,
-                      "top": -6745,
-                      "topMix": 53,
-                      "topY": 4,
                       "power": 88,
                       "sat": -35
                     }
@@ -1193,17 +1462,17 @@
                   {
                     "label": "Gelo",
                     "values": {
+                      "lowHue": 224,
+                      "lowSat": 50,
+                      "lowLum": -7,
+                      "midHue": 177,
+                      "midSat": 22,
+                      "midLum": 3,
+                      "topHue": 191,
+                      "topSat": 16,
+                      "topLum": 4,
+                      "blend": 50,
                       "balance": 0,
-                      "feather": 23,
-                      "low": -13346630,
-                      "lowMix": 62,
-                      "lowY": -7,
-                      "mid": -12530491,
-                      "midMix": 28,
-                      "midY": 3,
-                      "top": -4984321,
-                      "topMix": 32,
-                      "topY": 4,
                       "power": 88,
                       "sat": -25
                     }
@@ -1211,12 +1480,24 @@
                 ]
               },
               {
-                "type": "control",
-                "key": "low"
-              },
-              {
-                "type": "control",
-                "key": "mid"
+                "type": "button",
+                "label": "Zerar todas as faixas",
+                "icon": "reset",
+                "values": {
+                  "lowHue": 196,
+                  "lowSat": 0,
+                  "lowLum": 0,
+                  "midHue": 24,
+                  "midSat": 0,
+                  "midLum": 0,
+                  "topHue": 38,
+                  "topSat": 0,
+                  "topLum": 0,
+                  "blend": 50,
+                  "balance": 0,
+                  "power": 100,
+                  "sat": 0
+                }
               },
               {
                 "type": "grid",
@@ -1230,6 +1511,35 @@
                     "label": "Mascarar cópia",
                     "run": "masked",
                     "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Restaurar",
+                    "icon": "reset",
+                    "values": {
+                      "lowHue": 196,
+                      "lowSat": 33,
+                      "lowLum": -7,
+                      "midHue": 24,
+                      "midSat": 11,
+                      "midLum": 3,
+                      "topHue": 38,
+                      "topSat": 24,
+                      "topLum": 4,
+                      "blend": 50,
+                      "balance": 0,
+                      "power": 88,
+                      "sat": 3
+                    }
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
                   }
                 ]
               }
@@ -1275,7 +1585,10 @@
           "halo": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z",
           "eye": "M2 12 Q12 -2 22 12 Q12 26 2 12 Z M15 12 C15 8 9 8 9 12 C9 16 15 16 15 12 Z",
           "drop": "M12 2 C10 6 5 10 5 14 C5 24 19 24 19 14 C19 10 14 6 12 2 Z M9 14 Q9 17 12 18",
-          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22"
+          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22",
+          "shadow": "M20 15 C16 25 1 20 4 10 C5 7 7 5 10 4 C6 12 13 19 20 15 Z",
+          "middle": "M12 3 C24 3 24 21 12 21 C0 21 0 3 12 3 Z M12 3 V21 M8 5 V19 M5 8 V16",
+          "light": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z"
         },
         "commands": {
           "preview": [
@@ -1335,43 +1648,36 @@
         "id": "iris",
         "name": "Íris Color"
       },
-      "thumbnail": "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",
+      "thumbnail": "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",
       "translations": {
         "en": {
-          "Abra cada amostra para escolher a cor da faixa de luz.": "Open each swatch to pick a color for that tonal range.",
-          "Ajustes": "Controls",
           "Aplicar em cópia": "Apply to copy",
           "Balanço": "Balance",
-          "Balanço × sobreposição": "Balance × overlap",
           "Cereja": "Cherry",
-          "Cor · Meios-tons": "Color · Midtones",
-          "Cor · Realces": "Color · Highlights",
-          "Cor · Sombras": "Color · Shadows",
           "Cópia com máscara da seleção": "Copy with selection mask",
           "Destino": "Output",
           "Estilos": "Looks",
           "Filme antigo": "Old film",
-          "Força global": "Master mix",
           "Gelo": "Ice",
-          "Luz · Meios-tons": "Level · Midtones",
-          "Luz · Realces": "Level · Highlights",
-          "Luz · Sombras": "Level · Shadows",
+          "Intensidade": "Intensity",
+          "Luminância": "Luminance",
           "Mascarar cópia": "Mask copy",
+          "Matiz": "Hue",
           "Meios-tons": "Midtones",
+          "Mistura": "Blending",
           "Máscara oval central": "Center oval mask",
-          "Painel": "Panel",
           "Petróleo e mel": "Teal and honey",
           "Realces": "Highlights",
           "Restaurar": "Reset",
           "Saturação": "Saturation",
-          "Saída": "Output",
+          "Saturação geral": "Overall saturation",
           "Selecione uma região antes de abrir para criar uma máscara editável. Use uma camada de imagem sem máscara.": "Select a region before opening to create an editable mask. Use an unmasked image layer.",
-          "Sobreposição": "Overlap",
           "Sombras": "Shadows",
           "Transição": "Knee",
           "Três zonas": "Three zones",
-          "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original.": "Choose Preview to adjust. With an active selection, Mask copy preserves the original.",
           "Ver no projeto": "Preview",
+          "Zerar faixa": "Clear range",
+          "Zerar todas as faixas": "Clear all ranges",
           "Íris · Três zonas": "Íris · Three zones"
         }
       }
@@ -1563,9 +1869,36 @@
       "module": {
         "pages": [
           {
-            "id": "home",
-            "title": "Painel",
+            "id": "band0",
+            "title": "Correção local",
             "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Chave de cor",
+                    "open": "band1",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "control",
+                "key": "hue"
+              },
+              {
+                "type": "control",
+                "key": "sat"
+              },
+              {
+                "type": "control",
+                "key": "light"
+              },
               {
                 "type": "grid",
                 "items": [
@@ -1582,22 +1915,8 @@
                 ]
               },
               {
-                "type": "text",
-                "label": "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original."
-              },
-              {
                 "type": "grid",
                 "items": [
-                  {
-                    "label": "Ajustes",
-                    "open": "tune",
-                    "icon": "tune"
-                  },
-                  {
-                    "label": "Estilos",
-                    "open": "looks",
-                    "icon": "looks"
-                  },
                   {
                     "label": "Destino",
                     "open": "output",
@@ -1605,68 +1924,35 @@
                   },
                   {
                     "label": "Restaurar",
-                    "icon": "reset",
                     "values": {
-                      "key": -684233,
-                      "width": 32,
-                      "soft": 27,
-                      "black": 0,
-                      "white": 100,
-                      "invert": 0,
-                      "show": 0,
                       "hue": -30,
                       "sat": 25,
                       "light": 7
-                    }
+                    },
+                    "icon": "reset"
                   }
                 ]
-              },
-              {
-                "type": "control",
-                "key": "key"
-              },
-              {
-                "type": "control",
-                "key": "width"
-              },
-              {
-                "type": "control",
-                "key": "show"
-              },
-              {
-                "type": "control",
-                "key": "hue"
               }
             ]
           },
           {
-            "id": "tune",
-            "title": "Ajustes",
+            "id": "band1",
+            "title": "Chave de cor",
             "blocks": [
               {
                 "type": "grid",
                 "items": [
                   {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
+                    "label": "Correção local",
+                    "open": "band0",
+                    "icon": "tune"
                   },
                   {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
                   }
                 ]
-              },
-              {
-                "type": "pad",
-                "x": "hue",
-                "y": "sat",
-                "label": "Matiz × saturação"
-              },
-              {
-                "type": "section",
-                "label": "Chave de cor"
               },
               {
                 "type": "control",
@@ -1679,6 +1965,21 @@
               {
                 "type": "control",
                 "key": "soft"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -1697,20 +1998,27 @@
                 "key": "show"
               },
               {
-                "type": "section",
-                "label": "Correção local"
-              },
-              {
-                "type": "control",
-                "key": "hue"
-              },
-              {
-                "type": "control",
-                "key": "sat"
-              },
-              {
-                "type": "control",
-                "key": "light"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Restaurar",
+                    "values": {
+                      "key": -684233,
+                      "width": 32,
+                      "soft": 27,
+                      "black": 0,
+                      "white": 100,
+                      "invert": 0,
+                      "show": 0
+                    },
+                    "icon": "reset"
+                  }
+                ]
               }
             ]
           },
@@ -1799,14 +2107,6 @@
                 ]
               },
               {
-                "type": "control",
-                "key": "key"
-              },
-              {
-                "type": "control",
-                "key": "width"
-              },
-              {
                 "type": "grid",
                 "items": [
                   {
@@ -1818,6 +2118,32 @@
                     "label": "Mascarar cópia",
                     "run": "masked",
                     "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Restaurar",
+                    "icon": "reset",
+                    "values": {
+                      "key": -684233,
+                      "width": 32,
+                      "soft": 27,
+                      "black": 0,
+                      "white": 100,
+                      "invert": 0,
+                      "show": 0,
+                      "hue": -30,
+                      "sat": 25,
+                      "light": 7
+                    }
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
                   }
                 ]
               }
@@ -1863,7 +2189,10 @@
           "halo": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z",
           "eye": "M2 12 Q12 -2 22 12 Q12 26 2 12 Z M15 12 C15 8 9 8 9 12 C9 16 15 16 15 12 Z",
           "drop": "M12 2 C10 6 5 10 5 14 C5 24 19 24 19 14 C19 10 14 6 12 2 Z M9 14 Q9 17 12 18",
-          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22"
+          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22",
+          "shadow": "M20 15 C16 25 1 20 4 10 C5 7 7 5 10 4 C6 12 13 19 20 15 Z",
+          "middle": "M12 3 C24 3 24 21 12 21 C0 21 0 3 12 3 Z M12 3 V21 M8 5 V19 M5 8 V16",
+          "light": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z"
         },
         "commands": {
           "preview": [
@@ -1926,7 +2255,6 @@
       "thumbnail": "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",
       "translations": {
         "en": {
-          "Ajustes": "Controls",
           "Amostre uma cor, visualize a região e desligue o mapa antes de aplicar.": "Sample a color, inspect the region and switch off the map before applying.",
           "Aplicar em cópia": "Apply to copy",
           "Chave de cor": "Color key",
@@ -1945,10 +2273,8 @@
           "Luz máxima": "Maximum light",
           "Luz mínima": "Minimum light",
           "Mascarar cópia": "Mask copy",
-          "Matiz × saturação": "Hue × saturation",
           "Mostrar mapa em cinza": "Show grayscale key",
           "Máscara oval central": "Center oval mask",
-          "Painel": "Panel",
           "Restaurar": "Reset",
           "Rotação de matiz": "Hue shift",
           "Saturação": "Saturation",
@@ -1956,7 +2282,6 @@
           "Suavidade": "Softness",
           "Tangerina": "Tangerine",
           "Tolerância": "Tolerance",
-          "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original.": "Choose Preview to adjust. With an active selection, Mask copy preserves the original.",
           "Ver no projeto": "Preview",
           "Íris · Cor seletiva": "Íris · Selective color"
         }
@@ -2206,108 +2531,23 @@
       "module": {
         "pages": [
           {
-            "id": "home",
-            "title": "Painel",
+            "id": "band0",
+            "title": "Curva tonal",
             "blocks": [
               {
                 "type": "grid",
                 "items": [
                   {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
-                  },
-                  {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
-                  }
-                ]
-              },
-              {
-                "type": "text",
-                "label": "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original."
-              },
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ajustes",
-                    "open": "tune",
+                    "label": "Vermelho",
+                    "open": "band1",
                     "icon": "tune"
                   },
                   {
-                    "label": "Estilos",
-                    "open": "looks",
-                    "icon": "looks"
-                  },
-                  {
-                    "label": "Destino",
-                    "open": "output",
-                    "icon": "target"
-                  },
-                  {
-                    "label": "Restaurar",
-                    "icon": "reset",
-                    "values": {
-                      "floorB": 2,
-                      "quarter": -23,
-                      "center": 3,
-                      "three": 21,
-                      "peak": -6,
-                      "liftR": 0,
-                      "gammaR": 0,
-                      "gainR": 0,
-                      "liftG": 0,
-                      "gammaG": 0,
-                      "gainG": 0,
-                      "liftB": 0,
-                      "gammaB": 0,
-                      "gainB": 0
-                    }
+                    "label": "Verde",
+                    "open": "band2",
+                    "icon": "tune"
                   }
                 ]
-              },
-              {
-                "type": "control",
-                "key": "quarter"
-              },
-              {
-                "type": "control",
-                "key": "center"
-              },
-              {
-                "type": "control",
-                "key": "three"
-              },
-              {
-                "type": "control",
-                "key": "peak"
-              }
-            ]
-          },
-          {
-            "id": "tune",
-            "title": "Ajustes",
-            "blocks": [
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
-                  },
-                  {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
-                  }
-                ]
-              },
-              {
-                "type": "section",
-                "label": "Curva tonal"
               },
               {
                 "type": "control",
@@ -2322,6 +2562,21 @@
                 "key": "center"
               },
               {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
                 "type": "control",
                 "key": "three"
               },
@@ -2330,8 +2585,61 @@
                 "key": "peak"
               },
               {
-                "type": "section",
-                "label": "Vermelho"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Azul",
+                    "open": "band3",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Restaurar",
+                    "values": {
+                      "floorB": 2,
+                      "quarter": -23,
+                      "center": 3,
+                      "three": 21,
+                      "peak": -6
+                    },
+                    "icon": "reset"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "band1",
+            "title": "Vermelho",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Curva tonal",
+                    "open": "band0",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Verde",
+                    "open": "band2",
+                    "icon": "tune"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -2346,8 +2654,74 @@
                 "key": "gainR"
               },
               {
-                "type": "section",
-                "label": "Verde"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Azul",
+                    "open": "band3",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Restaurar",
+                    "values": {
+                      "liftR": 0,
+                      "gammaR": 0,
+                      "gainR": 0
+                    },
+                    "icon": "reset"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "band2",
+            "title": "Verde",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Curva tonal",
+                    "open": "band0",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Vermelho",
+                    "open": "band1",
+                    "icon": "tune"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -2362,8 +2736,74 @@
                 "key": "gainG"
               },
               {
-                "type": "section",
-                "label": "Azul"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Azul",
+                    "open": "band3",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Restaurar",
+                    "values": {
+                      "liftG": 0,
+                      "gammaG": 0,
+                      "gainG": 0
+                    },
+                    "icon": "reset"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "band3",
+            "title": "Azul",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Curva tonal",
+                    "open": "band0",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Vermelho",
+                    "open": "band1",
+                    "icon": "tune"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -2376,6 +2816,55 @@
               {
                 "type": "control",
                 "key": "gainB"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Verde",
+                    "open": "band2",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  },
+                  {
+                    "label": "Restaurar",
+                    "values": {
+                      "liftB": 0,
+                      "gammaB": 0,
+                      "gainB": 0
+                    },
+                    "icon": "reset"
+                  }
+                ]
               }
             ]
           },
@@ -2465,14 +2954,6 @@
                 ]
               },
               {
-                "type": "control",
-                "key": "quarter"
-              },
-              {
-                "type": "control",
-                "key": "center"
-              },
-              {
                 "type": "grid",
                 "items": [
                   {
@@ -2484,6 +2965,36 @@
                     "label": "Mascarar cópia",
                     "run": "masked",
                     "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Restaurar",
+                    "icon": "reset",
+                    "values": {
+                      "floorB": 2,
+                      "quarter": -23,
+                      "center": 3,
+                      "three": 21,
+                      "peak": -6,
+                      "liftR": 0,
+                      "gammaR": 0,
+                      "gainR": 0,
+                      "liftG": 0,
+                      "gammaG": 0,
+                      "gainG": 0,
+                      "liftB": 0,
+                      "gammaB": 0,
+                      "gainB": 0
+                    }
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
                   }
                 ]
               }
@@ -2529,7 +3040,10 @@
           "halo": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z",
           "eye": "M2 12 Q12 -2 22 12 Q12 26 2 12 Z M15 12 C15 8 9 8 9 12 C9 16 15 16 15 12 Z",
           "drop": "M12 2 C10 6 5 10 5 14 C5 24 19 24 19 14 C19 10 14 6 12 2 Z M9 14 Q9 17 12 18",
-          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22"
+          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22",
+          "shadow": "M20 15 C16 25 1 20 4 10 C5 7 7 5 10 4 C6 12 13 19 20 15 Z",
+          "middle": "M12 3 C24 3 24 21 12 21 C0 21 0 3 12 3 Z M12 3 V21 M8 5 V19 M5 8 V16",
+          "light": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z"
         },
         "commands": {
           "preview": [
@@ -2592,7 +3106,6 @@
       "thumbnail": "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",
       "translations": {
         "en": {
-          "Ajustes": "Controls",
           "Altas luzes": "Upper tones",
           "Aplicar em cópia": "Apply to copy",
           "Azul": "Blue",
@@ -2614,7 +3127,6 @@
           "Mascarar cópia": "Mask copy",
           "Máscara oval central": "Center oval mask",
           "Noturno": "Night",
-          "Painel": "Panel",
           "Pedestal · Azul": "Lift · Blue",
           "Pedestal · Verde": "Lift · Green",
           "Pedestal · Vermelho": "Lift · Red",
@@ -2624,7 +3136,6 @@
           "Retrô": "Retro",
           "Selecione uma região antes de abrir para criar uma máscara editável. Use uma camada de imagem sem máscara.": "Select a region before opening to create an editable mask. Use an unmasked image layer.",
           "Sombras": "Shadows",
-          "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original.": "Choose Preview to adjust. With an active selection, Mask copy preserves the original.",
           "Ver no projeto": "Preview",
           "Verde": "Green",
           "Vermelho": "Red",
@@ -2837,100 +3348,23 @@
       "module": {
         "pages": [
           {
-            "id": "home",
-            "title": "Painel",
+            "id": "band0",
+            "title": "Detalhes",
             "blocks": [
               {
                 "type": "grid",
                 "items": [
                   {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
-                  },
-                  {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
-                  }
-                ]
-              },
-              {
-                "type": "text",
-                "label": "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original."
-              },
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ajustes",
-                    "open": "tune",
+                    "label": "Lente",
+                    "open": "band1",
                     "icon": "tune"
                   },
                   {
-                    "label": "Estilos",
-                    "open": "looks",
-                    "icon": "looks"
-                  },
-                  {
-                    "label": "Destino",
-                    "open": "output",
-                    "icon": "target"
-                  },
-                  {
-                    "label": "Restaurar",
-                    "icon": "reset",
-                    "values": {
-                      "clean": 10,
-                      "keep": 73,
-                      "sharp": 52,
-                      "radius": 2,
-                      "threshold": 6,
-                      "vig": 37,
-                      "mid": 43,
-                      "soft": 76,
-                      "grain": 10,
-                      "cell": 2
-                    }
+                    "label": "Película",
+                    "open": "band2",
+                    "icon": "tune"
                   }
                 ]
-              },
-              {
-                "type": "control",
-                "key": "sharp"
-              },
-              {
-                "type": "control",
-                "key": "vig"
-              },
-              {
-                "type": "control",
-                "key": "grain"
-              }
-            ]
-          },
-          {
-            "id": "tune",
-            "title": "Ajustes",
-            "blocks": [
-              {
-                "type": "grid",
-                "items": [
-                  {
-                    "label": "Ver no projeto",
-                    "run": "preview",
-                    "icon": "eye"
-                  },
-                  {
-                    "label": "Mascarar cópia",
-                    "run": "masked",
-                    "icon": "mask"
-                  }
-                ]
-              },
-              {
-                "type": "section",
-                "label": "Detalhes"
               },
               {
                 "type": "control",
@@ -2945,6 +3379,21 @@
                 "key": "sharp"
               },
               {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
                 "type": "control",
                 "key": "radius"
               },
@@ -2953,8 +3402,52 @@
                 "key": "threshold"
               },
               {
-                "type": "section",
-                "label": "Lente"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "Restaurar",
+                "values": {
+                  "clean": 10,
+                  "keep": 73,
+                  "sharp": 52,
+                  "radius": 2,
+                  "threshold": 6
+                },
+                "icon": "reset"
+              }
+            ]
+          },
+          {
+            "id": "band1",
+            "title": "Lente",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Detalhes",
+                    "open": "band0",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Película",
+                    "open": "band2",
+                    "icon": "tune"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -2969,8 +3462,65 @@
                 "key": "soft"
               },
               {
-                "type": "section",
-                "label": "Película"
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "Restaurar",
+                "values": {
+                  "vig": 37,
+                  "mid": 43,
+                  "soft": 76
+                },
+                "icon": "reset"
+              }
+            ]
+          },
+          {
+            "id": "band2",
+            "title": "Película",
+            "blocks": [
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Detalhes",
+                    "open": "band0",
+                    "icon": "tune"
+                  },
+                  {
+                    "label": "Lente",
+                    "open": "band1",
+                    "icon": "tune"
+                  }
+                ]
               },
               {
                 "type": "control",
@@ -2979,6 +3529,45 @@
               {
                 "type": "control",
                 "key": "cell"
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Ver no projeto",
+                    "run": "preview",
+                    "icon": "eye"
+                  },
+                  {
+                    "label": "Mascarar cópia",
+                    "run": "masked",
+                    "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Estilos",
+                    "open": "looks",
+                    "icon": "looks"
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "Restaurar",
+                "values": {
+                  "grain": 10,
+                  "cell": 2
+                },
+                "icon": "reset"
               }
             ]
           },
@@ -3052,14 +3641,6 @@
                 ]
               },
               {
-                "type": "control",
-                "key": "sharp"
-              },
-              {
-                "type": "control",
-                "key": "vig"
-              },
-              {
                 "type": "grid",
                 "items": [
                   {
@@ -3071,6 +3652,32 @@
                     "label": "Mascarar cópia",
                     "run": "masked",
                     "icon": "mask"
+                  }
+                ]
+              },
+              {
+                "type": "grid",
+                "items": [
+                  {
+                    "label": "Restaurar",
+                    "icon": "reset",
+                    "values": {
+                      "clean": 10,
+                      "keep": 73,
+                      "sharp": 52,
+                      "radius": 2,
+                      "threshold": 6,
+                      "vig": 37,
+                      "mid": 43,
+                      "soft": 76,
+                      "grain": 10,
+                      "cell": 2
+                    }
+                  },
+                  {
+                    "label": "Destino",
+                    "open": "output",
+                    "icon": "target"
                   }
                 ]
               }
@@ -3116,7 +3723,10 @@
           "halo": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z",
           "eye": "M2 12 Q12 -2 22 12 Q12 26 2 12 Z M15 12 C15 8 9 8 9 12 C9 16 15 16 15 12 Z",
           "drop": "M12 2 C10 6 5 10 5 14 C5 24 19 24 19 14 C19 10 14 6 12 2 Z M9 14 Q9 17 12 18",
-          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22"
+          "zones": "M12 2 L21 7 V17 L12 22 L3 17 V7 Z M3 7 L12 12 L21 7 M12 12 V22",
+          "shadow": "M20 15 C16 25 1 20 4 10 C5 7 7 5 10 4 C6 12 13 19 20 15 Z",
+          "middle": "M12 3 C24 3 24 21 12 21 C0 21 0 3 12 3 Z M12 3 V21 M8 5 V19 M5 8 V16",
+          "light": "M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M5 5 L7 7 M17 17 L19 19 M5 19 L7 17 M17 7 L19 5 M17 12 C17 5 7 5 7 12 C7 19 17 19 17 12 Z"
         },
         "commands": {
           "preview": [
@@ -3180,7 +3790,6 @@
       "translations": {
         "en": {
           "Acabamento": "Finishing",
-          "Ajustes": "Controls",
           "Analógico": "Analog",
           "Aplicar em cópia": "Apply to copy",
           "Cópia com máscara da seleção": "Copy with selection mask",
@@ -3194,7 +3803,6 @@
           "Mascarar cópia": "Mask copy",
           "Máscara oval central": "Center oval mask",
           "Nitidez": "Sharpen",
-          "Painel": "Panel",
           "Papel claro": "Bright paper",
           "Película": "Film",
           "Ponto médio": "Midpoint",
@@ -3206,7 +3814,6 @@
           "Selecione uma região antes de abrir para criar uma máscara editável. Use uma camada de imagem sem máscara.": "Select a region before opening to create an editable mask. Use an unmasked image layer.",
           "Suavidade": "Softness",
           "Tamanho": "Size",
-          "Use Ver no projeto para ajustar. Com seleção ativa, Mascarar cópia preserva o original.": "Choose Preview to adjust. With an active selection, Mask copy preserves the original.",
           "Ver no projeto": "Preview",
           "Vinheta": "Vignette",
           "Íris · Acabamento": "Íris · Finishing"

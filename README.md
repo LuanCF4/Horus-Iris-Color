@@ -4,9 +4,9 @@
 
 Grade a sunset by exposure, three tonal zones, selective color and RGB curves. Finish with texture, noise reduction and grain.
 
-[![Download Iris-Color.horusaddon](https://img.shields.io/badge/Download-v1.0.0-2968CB?style=for-the-badge&logo=github)](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color.horusaddon)
+[![Download Iris-Color.horusaddon](https://img.shields.io/badge/Download-v1.1.0-2968CB?style=for-the-badge&logo=github)](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon)
 
-[Iris-Color.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color.horusaddon) · [SHA-256](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color.horusaddon.sha256) · [All presets](GALLERY.md) · [Offline comparison](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color-Preview.html)
+[Iris-Color.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon) · [SHA-256](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon.sha256) · [All presets](GALLERY.md) · [Offline comparison](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color-Preview.html)
 
 | [![Original](images/develop-0.png)](images/develop-0.png) | [![Teal and honey](images/wheels-1.png)](images/wheels-1.png) |
 | :---: | :---: |
@@ -17,6 +17,8 @@ Grade a sunset by exposure, three tonal zones, selective color and RGB curves. F
 | Curves and channels · Retro | Selective color · Isolated color | Develop · Silver |
 
 ## Filters → Íris Color
+
+In **Three zones**, start with shadows and switch to midtones or highlights. Adjust **Hue, Saturation and Luminance** for the active range. **Blending** smooths transitions and **Balance** shifts them. Use **Clear range** to remove one correction or **Looks → Clear all ranges** for a neutral starting point.
 
 Start on an unmasked image layer. Make a selection, open a panel and choose **Mask copy** to create an editable mask on a graded copy. **Output** also offers a centered ellipse. Use **Preview** for direct editing. Switch off the grayscale key before applying selective color. These panels process image pixels. Use a RAW decoder first for camera files.
 
