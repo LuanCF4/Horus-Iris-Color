@@ -1,0 +1,29 @@
+# Íris Color
+
+[Português](LEIA-ME.md) · [Hórus Design](https://github.com/LuanCF4/Horus-Design-Android#addons) · 5 filters · 22 presets
+
+Grade a sunset by exposure, three tonal zones, selective color and RGB curves. Finish with texture, noise reduction and grain.
+
+[![Download Iris-Color.horusaddon](https://img.shields.io/badge/Download-v1.0.0-2968CB?style=for-the-badge&logo=github)](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color.horusaddon)
+
+[Iris-Color.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color.horusaddon) · [SHA-256](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color.horusaddon.sha256) · [All presets](GALLERY.md) · [Offline comparison](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.0.0/Iris-Color-Preview.html)
+
+| [![Original](images/develop-0.png)](images/develop-0.png) | [![Teal and honey](images/wheels-1.png)](images/wheels-1.png) |
+| :---: | :---: |
+| Original | Teal and honey |
+
+| [![Curves and channels · Retro](images/curves-3.png)](images/curves-3.png) | [![Selective color · Isolated color](images/qualifier-4.png)](images/qualifier-4.png) | [![Develop · Silver](images/develop-4.png)](images/develop-4.png) |
+| :---: | :---: | :---: |
+| Curves and channels · Retro | Selective color · Isolated color | Develop · Silver |
+
+## Filters → Íris Color
+
+Start on an unmasked image layer. Make a selection, open a panel and choose **Mask copy** to create an editable mask on a graded copy. **Output** also offers a centered ellipse. Use **Preview** for direct editing. Switch off the grayscale key before applying selective color. These panels process image pixels. Use a RAW decoder first for camera files.
+
+Develop (5) · Three zones (4) · Selective color (5) · Curves and channels (4) · Finishing (4)
+
+## Install
+
+Open **Settings → Addons → Addon store → Community** and look for **Íris Color**. For a local install, download the file above and choose **Settings → Addons → Install addon**. Review project access before confirming.
+
+Tested with Hórus Design beta 204 in local Android renderer tests. Only project editing access is requested. [Report a problem](https://github.com/LuanCF4/Horus-Iris-Color/issues).
