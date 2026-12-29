@@ -1,6 +1,6 @@
-# Íris Color · Todos os estilos
+# Chroma Drive · Todos os estilos
 
-[← Íris Color](LEIA-ME.md) · [English](GALLERY.md) · [Comparador offline](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color-Preview.html)
+[← Chroma Drive](LEIA-ME.md) · [English](GALLERY.md) · [Comparador offline](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.1/Chroma-Drive-Preview.html)
 
 Abra qualquer imagem em tamanho real. A arte é original. Cada sequência usa a mesma imagem de 560 × 280, processada pelo motor da beta 204 do Hórus na ordem dos estilos.
 

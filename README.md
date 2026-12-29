@@ -1,12 +1,14 @@
-# <img src="images/icon.svg" width="42" height="42" align="absmiddle" alt=""> Íris Color
+# <img src="images/icon.svg" width="42" height="42" align="absmiddle" alt=""> Chroma Drive
+
+Formerly **Íris Color**. Install version 1.1.1 over the previous package to update it.
 
 [Português](LEIA-ME.md) · [Hórus Design](https://github.com/LuanCF4/Horus-Design-Android#addons) · 5 filters · 22 presets
 
 Grade a sunset by exposure, three tonal zones, selective color and RGB curves. Finish with texture, noise reduction and grain.
 
-[![Download Iris-Color.horusaddon](https://img.shields.io/badge/Download-v1.1.0-2968CB?style=for-the-badge&logo=github)](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon)
+[![Download Chroma-Drive.horusaddon](images/download.svg)](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.1/Chroma-Drive.horusaddon)
 
-[Iris-Color.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon) · [SHA-256](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon.sha256) · [All presets](GALLERY.md) · [Offline comparison](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color-Preview.html)
+[Chroma-Drive.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.1/Chroma-Drive.horusaddon) · [SHA-256](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.1/Chroma-Drive.horusaddon.sha256) · [All presets](GALLERY.md) · [Offline comparison](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.1/Chroma-Drive-Preview.html)
 
 | [![Original](images/develop-0.png)](images/develop-0.png) | [![Teal and honey](images/wheels-1.png)](images/wheels-1.png) |
 | :---: | :---: |
@@ -16,7 +18,7 @@ Grade a sunset by exposure, three tonal zones, selective color and RGB curves. F
 | :---: | :---: | :---: |
 | Curves and channels · Retro | Selective color · Isolated color | Develop · Silver |
 
-## Filters → Íris Color
+## Filters → Chroma Drive
 
 In **Three zones**, start with shadows and switch to midtones or highlights. Adjust **Hue, Saturation and Luminance** for the active range. **Blending** smooths transitions and **Balance** shifts them. Use **Clear range** to remove one correction or **Looks → Clear all ranges** for a neutral starting point.
 
@@ -26,8 +28,8 @@ Develop (5) · Three zones (4) · Selective color (5) · Curves and channels (4)
 
 ## Install
 
-1. [Download Iris-Color.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.0/Iris-Color.horusaddon) to your device.
+1. [Download Chroma-Drive.horusaddon](https://github.com/LuanCF4/Horus-Iris-Color/releases/download/v1.1.1/Chroma-Drive.horusaddon) to your device.
 2. Open **Settings → Addons → Install addon** in Hórus and choose the file. Review the permissions before confirming.
-3. Open an image and choose **Filters → Íris Color**. The addon works offline once installed.
+3. Open an image and choose **Filters → Chroma Drive**. The addon works offline once installed.
 
-Tested with Hórus Design beta 204 in local Android renderer tests. Only project editing access is requested. [Report a problem](https://github.com/LuanCF4/Horus-Iris-Color/issues).
+Tested with Hórus Design beta 209 in local Android renderer tests. Only project editing access is requested. [Report a problem](https://github.com/LuanCF4/Horus-Iris-Color/issues).
